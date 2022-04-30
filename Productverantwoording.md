@@ -1,4 +1,4 @@
-# Productverantwoording ‘SushiFilesharing' applicatie  
+# Productverantwoording 'Mad Libs' applicatie  
 Full stack applicatie i.o.v. Avans Hogeschool (Academie voor Deeltijd)
 
 ## Omschrijving leeruitkomst  
