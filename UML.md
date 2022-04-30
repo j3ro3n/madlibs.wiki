@@ -4,5 +4,8 @@
 - [[Usecasediagram]]
 - [[Usecasescenarios]]
 - [[Wireframes]]
+- [[Activiteitendiagram]]
+- [[Sequencediagram]]
+- [[ERDdiagram]]
 - [[Classdiagram]]
 - [[Packagesdiagram]]
