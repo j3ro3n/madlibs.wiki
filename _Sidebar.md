@@ -3,7 +3,7 @@
 - [[Opdracht]]  
     * [[Beoordelingscriteria]]  
 - [[Productverantwoording]]
-- [[ProductOmschrijving]]
+- [[Productomschrijving]]
 - [[UserStories]]
 - [[RequirementsTraceability]] 
 - [[Infrastructuur]]
