@@ -5,6 +5,7 @@
 - [[Productverantwoording]]
 - [[Productomschrijving]]
 - [[UserStories]]
+- [[DefinitionOfDone]]
 - [[RequirementsTraceability]] 
 - [[Infrastructuur]]
 - [[UML]]

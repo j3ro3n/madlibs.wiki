@@ -1,47 +1,30 @@
-# User stories applicatie
+### Beschrijving:
+Madder Libs, een applicatie waarbij je bepaalde open plekken in zinnen vervangt door willekeurig gekozen worden. Dit kan hilarische resultaten hebben.
 
-- Als gebruiker wil ik bestanden uploaden in een (shared) database zodat de bestanden centraal op een server staan.
-  (Req_01, Req_02, Req_08, Req_09)
-- Als gebruiker wil ik geïnformeerd worden wanneer een job is geslaagd. (Req_04, Req_08)
-- Als gebruiker wil ik geïnformeerd worden wanneer een job is gefaald. (Req_04, Req_09)
-- Als gebruiker wil ik bestanden van meer dan 4GB uploaden. (Req_03)
-- Als gebruiker wil ik een remote directory structuur maken. (Req_06, Req_12)
-- Als gebruiker wil ik dat de bestanden worden gesynchroniseerd met de server zodat alle gebruikers hetzelfde bestand hebben. (Req_13)
-- Als gebruiker wil ik geuploade bestanden ophalen, zodat ik de bestanden lokaal in mijn bezit heb. (Req_10, Req_11)
+### Doel:		
+Het vermaken van de gebruikers.
 
-- Als gebruiker wil ik dat de verbinding altijd over https gaat zodat de verbinding veilig is. (Req_07, Req_15, Req_16)
-- Als gebruiker wil ik dat de bestanden een sha256 hashwaarde krijgen zodat gecontroleerd kan worden dat het bestand correct is. (Req_05)
-- Als gebruiker wil ik dat er een correcte afhandeling van netwerkproblemen is. (Req_14)
+### Doelgroep:
+De Kroeg doelgroep, met opties om te kuisen waar nodig.
 
+## User Stories  
 
-### Directory
->#####Functie 1:    Create/Update    ->  client.jar --make-dir $DIR
->- Req_01, Req_02, Req_03, Req_04, Req_05, Req_06, Req_07, Req_08, Req_09, Req_11, Req_12, Req_13, Req_14, Req_15,
-   Req_16, Req_17, Req_18, Req_19, Req_20, Req_21, Req_22. Req_23
->
->#####Functie 2:    Read             ->  client.jar --list $DIR
->
->- Req_02, Req_04, Req_05, Req_07, Req_08, Req_09, Req_14, Req_17, Req_19, Req_20
+| ID  | User story                                                                                                                         | Category  |  
+|-----|------------------------------------------------------------------------------------------------------------------------------------|-----------|  
+| 1   | Als gebruiker wil ik een uitleg gepresenteerd krijgen zodat ik kan leren hoe het spel werkt.                                       | Welcome   |
+| 2   | Als gebruiker wil ik een sessie ID invoeren, zodat ik met anderen kan spelen.                                                      | Welcome   |
+| 3   | Als gebruiker wil ik een nickname invoeren, zodat anderen weten wie ik ben.                                                        | Welcome   |
+| 4   | Als gebruiker wil ik een optionele profinaty filter, zodat de madlibs schoon blijven.                                              | Welcome   |
+| 5   | Als gebruiker wil ik een keuzemenu hebben met opties voor woorden passend bij categorieën.                                         | Selection |
+| 6   | Als gebruiker wil ik een timer tijdens het keuzemenu zodat een ronde niet oneindig duurt.                                          | Selection |
+| 7   | Als gebruiker wil ik een optionele vrije invoermogelijkheid hebben in het keuzemenu, zodat ik creatief kan zijn.                   | Selection |
+| 8   | Als gebruiker wil ik een keuzemenu kunnen shufflen, zodat ik nieuwe opties kan kiezen.                                             | Selection |
+| 9   | Als gebruiker wil ik een woord kunnen rapporteren als deze aanstootgevend is, zodat deze niet meer terug komt in de sessie.        | Selection |
+| 10  | Als gebruiker wil ik mijn gekozen woorden ingevuld zien in een madlibs zin en vergelijken met die van andere spelers in de sessie. | Result    |
+| 11  | Als gebruiker wil ik een puntensysteem zodat ik kan tracken wie de meeste punten heeft.                                            | Result    |
+| 12  | Als gebruiker wil ik kunnen kiezen welk antwoord ik het grappigst vindt, zodat een andere speler een punt kan verdienen.           | Result    |
+| 13  | Als gebruiker wil ik de applicatie in mobile browser kunnen spelen, zodat ik het altijd bij de hand heb.                           | Other     |
+| 14  | Als gebruiker wil ik geen persoonlijke informatie invoeren, zodat het volledig anoniem blijft.                                     | Other     |
+| 15  | Als gebruiker wil ik dat de applicatie betrouwbaar is, zodat ik altijd het spel kan spelen zonder problemen.                       | DevOps    |
+| 16  | Als gebruiker wil ik dat nieuwe functionaliteiten snel beschikbaar zijn, zodat ik ze snel kan uitproberen.                         | DevOps    |
 
->#####Functie 2.1:  Read             ->  client.jar --fetch $DIR
->
->- Req_02, Req_04, Req_05, Req_07, Req_08, Req_09, Req_, Req_14, Req_16, Req_17, Req_18, Req_19, Req_20, Req_22, Req_23
-
->
->#####Functie 3:    Delete           ->  client.jar --remove $DIR
->
->- Req_02, Req_04, Req_, Req_08, Req_09, Req_14, Req_22
-   o0o
-
-### File
->#####Functie 4:    Create/Update    ->  client.jar --backup $LOCAL_FILE:$REMOTE_DIR
->- Req_01, Req_02, Req_03, Req_04, Req_05, Req_06, Req_07, Req_08, Req_09, Req_11, Req_12, Req_13, Req_14, Req_15,
-   Req_16, Req_17, Req_18, Req_19, Req_20, Req_21, Req_22, Req_23
->
->#####Functie 5:    Read             ->  client.jar --fetch $FILE
->
->- Req_02, Req_04, Req_05, Req_07, Req_08, Req_09, Req_, Req_14, Req_16, Req_17, Req_18, Req_19, Req_20, Req_22, Req23
->
->#####Functie 6:    Delete           ->  client.jar --remove $FILE
->
->- Req_02, Req_04, Req_, Req_08, Req_09, Req_14, Req_22
