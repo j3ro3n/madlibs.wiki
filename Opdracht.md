@@ -3,12 +3,12 @@ De onderstaande opdrachten moeten worden uitgevoerd en voor ieder afzonderlijk i
 # Design Patterns 1
 Verzamel de volgende artefacten in je portfolio voor het assessment ten behoeve van de beoordeling van de leeruitkomsten:
 
-    Een PDF document met de naam Doelstelling en Analyse met daarin een verantwoording voor een te bouwen app en/of webapplicatie in een Full Stack Omgeving:
-        Een uitleg over de doelstelling van de applicatie
-        Analyseer de functionaliteit, prioriteer en leg vast in een lijst met user stories/functionele eisen
-        Maak een UseCase diagram en werk de belangrijkste usecases uit tot UC beschrijvingen
-        Leg de acceptatiecriteria vast
-        Maak van die Usecases testcases die passen bij de acceptatiecriteria en leg de teststrategie vast
+> Een PDF document met de naam Doelstelling en Analyse met daarin een verantwoording voor een te bouwen app en/of webapplicatie in een Full Stack Omgeving:
+> Een uitleg over de doelstelling van de applicatie
+> Analyseer de functionaliteit, prioriteer en leg vast in een lijst met user stories/functionele eisen
+> Maak een UseCase diagram en werk de belangrijkste usecases uit tot UC beschrijvingen
+> Leg de acceptatiecriteria vast
+> Maak van die Usecases testcases die passen bij de acceptatiecriteria en leg de teststrategie vast
 
 # Design Patterns 2
 Verzamel de volgende artefacten in je portfolio voor het assessment ten behoeve van de beoordeling van de leeruitkomsten:
