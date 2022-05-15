@@ -14,13 +14,13 @@ Verzamel de volgende artefacten in je portfolio voor het assessment ten behoeve 
 # Design Patterns 2
 Verzamel de volgende artefacten in je portfolio voor het assessment ten behoeve van de beoordeling van de leeruitkomsten:
 
-    Een PDF document met de naam Ontwerp met daarin de volgende UML diagrammen van de applicatie:
-        Een class diagram
-        Een Package Diagram met daarin de architectuur van de Full Stack oplossing
-        Belangrijkste Sequentiedragrammen
-        Wireframes en verantwoording hoe deze getest worden.
-        Een deployment diagram.
-        Geef apart aan welke design patterns er gehanteerd worden en verantwoord de keuzes.
+> Een PDF document met de naam Ontwerp met daarin de volgende UML diagrammen van de applicatie:
+> * Een class diagram
+> * Een Package Diagram met daarin de architectuur van de Full Stack oplossing
+> * Belangrijkste Sequentiedragrammen
+> * Wireframes en verantwoording hoe deze getest worden.
+> * Een deployment diagram.
+> * Geef apart aan welke design patterns er gehanteerd worden en verantwoord de keuzes.
 
 # Design Patterns 3
 Verzamel de volgende artefacten in je portfolio voor het assessment ten behoeve van de beoordeling van de leeruitkomsten:
