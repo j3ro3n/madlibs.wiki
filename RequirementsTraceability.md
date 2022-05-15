@@ -17,7 +17,9 @@ Prioritering aan de hand van het MoSCoW principe
 * Prio_01: Must-have, dit moet in de applicatie zitten.
 * Prio_02: Should-have, dit zou in de applicatie moeten zitten.
 * Prio_03: Could-have, beoogd in de applicatie te steken maar kan vervallen indien nodig, niet vereist.
-* Prio_04: Would-have, komt alleen in de applicatie wanneer er development tijd overblijft.  
+* Prio_04: Would-have, komt alleen in de applicatie wanneer er development tijd overblijft.
+
+N.B. Onder categorieën in de requirements wordt gedacht aan spel categorieën, zoals 'Zelfstandige naamwoord', 'Kleur', 'Fictioneel persoon', etc.
 
 ## Procesrequirements  
 
@@ -27,7 +29,7 @@ Prioritering aan de hand van het MoSCoW principe
 | Req_02         | Prio_02           | Als gebruiker wil ik met andere spelers kunnen spelen.                                                                              |
 | Req_03         | Prio_02           | Als gebruiker wil ik een nickname invoeren, zodat anderen weten wie ik ben.                                                         |
 | Req_04         | Prio_03           | Als gebruiker wil ik een optionele profanity filter, zodat de madlibs schoon blijven.                                               |
-| Req_05         | Prio_04           | Als gebruiker wil ik een keuzemenu hebben met opties voor woorden passend bij categorieën.                                          |
+| Req_05         | Prio_01           | Als gebruiker wil ik een keuzemenu hebben met opties voor woorden passend bij categorieën.                                          |
 | Req_06         | Prio_03           | Als gebruiker wil ik een tijdslimiet instellen zodat een ronde niet oneindig duurt.                                                 |
 | Req_07         | Prio_02           | Als gebruiker wil ik een optionele vrije invoermogelijkheid hebben, zodat ik creatief kan zijn.                                     |
 | Req_08         | Prio_02           | Als gebruiker wil ik een woord kunnen rapporteren als deze aanstootgevend is, zodat deze niet meer terug komt in de sessie.         |
@@ -35,7 +37,7 @@ Prioritering aan de hand van het MoSCoW principe
 | Req_10         | Prio_03           | Als gebruiker wil ik een puntensysteem zodat ik kan tracken wie de meeste punten heeft.                                             |
 | Req_11         | Prio_03           | Als gebruiker wil ik kunnen kiezen welk antwoord ik het grappigst vindt, zodat een andere speler een punt kan verdienen.            |
 | Req_12         | Prio_01           | Als gebruiker wil ik geen persoonlijke informatie invoeren, zodat het volledig anoniem blijft.                                      |
-* Met andere spelers vergelijken vereist multiplayer (Req_02) deze heeft eveneens Prio_02.
+* Met andere spelers vergelijken vereist multiplayer (Req_02) deze heeft eveneens Prio_02.  
  @TODO van een bullit een sterretje maken. (Jeroen)
 
 ## Systeemrequirements
@@ -48,7 +50,7 @@ Prioritering aan de hand van het MoSCoW principe
 | Req_16         | Prio_02  | Het systeem moet verschillende sessie ID's kunnen aanmaken.                                                   |
 | Req_17         | Prio_02  | Het systeem moet een mogelijkheid hebben om ge-anonimiseerd een naam aan een sessie te kunnen koppelen.       |
 | Req_18         | Prio_03  | Het systeem moet de mogelijkheid hebben om een timer in te kunnen stellen.                                    |
-| Req_19         | Prio_04  | Het systeem moet de mogelijkheid bieden om categorieën te selecteren.                                         |
+| Req_19         | Prio_01  | Het systeem moet de mogelijkheid bieden om categorieën te selecteren.                                         |
 | Req_20         | Prio_03  | Het systeem moet een profanity filter kunnen toepassen.                                                       |
 | Req_21         | Prio_01  | Het systeem moet een keuzemenu kunnen shuffelen, zodat er nieuwe opties gekozen kunnen worden.                |
 | Req_22         | Prio_02  | Het systeem moet tellen hoe vaak een woord verbannen wordt, zodat het woord uit het systeem gehaald wordt.    |

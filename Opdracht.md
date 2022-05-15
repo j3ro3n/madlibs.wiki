@@ -5,8 +5,8 @@ Verzamel de volgende artefacten in je portfolio voor het assessment ten behoeve 
 
 > Een PDF document met de naam Doelstelling en Analyse met daarin een verantwoording voor een te bouwen app en/of webapplicatie in een Full Stack Omgeving:
 >
-> * Een uitleg over de doelstelling van de applicatie
-> * Analyseer de functionaliteit, prioriteer en leg vast in een lijst met user stories/functionele eisen
+> * ~~Een uitleg over de doelstelling van de applicatie~~
+> * ~~Analyseer de functionaliteit, prioriteer en leg vast in een lijst met user stories/functionele eisen~~
 > * Maak een UseCase diagram en werk de belangrijkste usecases uit tot UC beschrijvingen
 > * Leg de acceptatiecriteria vast
 > * Maak van die Usecases testcases die passen bij de acceptatiecriteria en leg de teststrategie vast
