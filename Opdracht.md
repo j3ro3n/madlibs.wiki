@@ -14,27 +14,27 @@ Verzamel de volgende artefacten in je portfolio voor het assessment ten behoeve 
 # Design Patterns 2
 Verzamel de volgende artefacten in je portfolio voor het assessment ten behoeve van de beoordeling van de leeruitkomsten:
 
-    Een PDF document met de naam Ontwerp met daarin de volgende UML diagrammen van de applicatie:
-        Een class diagram
-        Een Package Diagram met daarin de architectuur van de Full Stack oplossing
-        Belangrijkste Sequentiedragrammen
-        Wireframes en verantwoording hoe deze getest worden.
-        Een deployment diagram.
-        Geef apart aan welke design patterns er gehanteerd worden en verantwoord de keuzes.
+> Een PDF document met de naam Ontwerp met daarin de volgende UML diagrammen van de applicatie:
+> * Een class diagram
+> * Een Package Diagram met daarin de architectuur van de Full Stack oplossing
+> * Belangrijkste Sequentiedragrammen
+> * Wireframes en verantwoording hoe deze getest worden.
+> * Een deployment diagram.
+> * Geef apart aan welke design patterns er gehanteerd worden en verantwoord de keuzes.
 
 # Design Patterns 3
 Verzamel de volgende artefacten in je portfolio voor het assessment ten behoeve van de beoordeling van de leeruitkomsten:
 
-    Werk de API voor de eigen applicatie uit.
-    Pas ontwerpen eventueel aan op basis van nieuwe inzichten voor de RESTFull API
-    Beschrijf in een PDF document met de naam Security en Privacy uit hoe aspecten van security en privacy uitwerken voor de applicatie. Neem deze en eerdere cursussen als leidraad
+> * Werk de API voor de eigen applicatie uit.
+> * Pas ontwerpen eventueel aan op basis van nieuwe inzichten voor de RESTFull API
+> * Beschrijf in een PDF document met de naam Security en Privacy uit hoe aspecten van security en privacy uitwerken voor de applicatie. Neem deze en eerdere cursussen als leidraad
 
 # Design Patterns 4
 Verzamel de volgende artefacten in je portfolio voor het assessment ten behoeve van de beoordeling van de leeruitkomsten:
 
-    Laat in een video met de naam Testing & Quality zien hoe er getest is op basis van de eerder uitgeschreven testcases
-    Deploy in een omgeving naar keuze en laat dit zien in een video met de naam Deployment
-    Verzamel alle code in een bestand code.zip
-    Lever alle artefacten (PDF, video, zip etc)  los in, dus niet gezipt! 
-    Lever het in via de juiste inleverlink 
+> * Laat in een video met de naam Testing & Quality zien hoe er getest is op basis van de eerder uitgeschreven testcases
+> * Deploy in een omgeving naar keuze en laat dit zien in een video met de naam Deployment
+> * Verzamel alle code in een bestand code.zip
+> * Lever alle artefacten (PDF, video, zip etc)  los in, dus niet gezipt! 
+> * Lever het in via de juiste inleverlink 
 

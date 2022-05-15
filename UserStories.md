@@ -1,5 +1,5 @@
 ### Beschrijving:
-Madder Libs, een applicatie waarbij je bepaalde open plekken in zinnen vervangt door willekeurig gekozen worden. Dit kan hilarische resultaten hebben.
+Madder Libs, een applicatie waarbij je bepaalde open plekken in zinnen vervangt door willekeurig gekozen woorden. Dit kan hilarische resultaten hebben.
 
 ### Doel:		
 Het vermaken van de gebruikers.
