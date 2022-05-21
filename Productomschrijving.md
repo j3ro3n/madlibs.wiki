@@ -1,7 +1,7 @@
 ## Productomschrijving MadLibs applicatie
 
 ### Spel omschrijving intro
-Mad Libs is 's werelds beste woordspel - en kan van iedereen de grappigste persoon in de kamer maken! Mad Libs zijn verhalen waarin woorden zijn verwijderd en vervangen door lege spaties. Eén speler fungeert als de "lezer" en vraagt de andere spelers, die het verhaal niet hebben gezien, om de lege plekken in te vullen met bijvoeglijke naamwoorden, zelfstandige naamwoorden, uitroepen, kleuren, bijvoeglijke naamwoorden en meer. Deze woorden worden ingevoegd in de lege plekken en vervolgens wordt het verhaal hardop voorgelezen met hilarische resultaten. Er zijn geen winnaars of verliezers, alleen gelach.
+Mad Libs is 's werelds beste woordspel en kan van iedereen de grappigste persoon in de kamer maken! Mad Libs zijn verhalen waarin woorden zijn verwijderd en vervangen door lege spaties. Eén speler fungeert als de "lezer" en vraagt de andere spelers, die het verhaal niet hebben gezien, om de lege plekken in te vullen met bijvoeglijke naamwoorden, zelfstandige naamwoorden, uitroepen, kleuren, bijvoeglijke naamwoorden en meer. Deze woorden worden ingevoegd in de lege plekken en vervolgens wordt het verhaal hardop voorgelezen met hilarische resultaten. Er zijn geen winnaars of verliezers, alleen gelach.
 
 ### Madder Libs
 Madder Libs neemt het concept van Mad Libs en geeft er een eigen draai aan. Geïnspireerd door spellen als Cards against Humanity brengt Madder Libs een competetief aspect naar Mad Libs, om te spelen bij het genot van een drankje in de kroeg.
