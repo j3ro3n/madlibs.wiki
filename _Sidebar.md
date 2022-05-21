@@ -10,7 +10,7 @@
 - [[Infrastructuur]]
 - [[UML]]
     * [[Wireframes]]
-    * [[Activiteitendiagram]]
+    * [[ActiviteitenDiagram]]
     * [[Sequencediagram]]
     * [[UsecaseScenarios]]
     * [[Usecasediagram]]
