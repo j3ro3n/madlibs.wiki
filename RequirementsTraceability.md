@@ -1,6 +1,6 @@
-# Requirements MadLibs applicatie
+# Requirements MadderLibs applicatie
 
-De requirements voor de MadLibs applicatie zijn onderverdeeld in 3 delen te weten proces, systeem- en niet functionle requirements.
+De requirements voor de MadderLibs applicatie zijn onderverdeeld in 3 delen te weten proces, systeem- en niet functionele requirements.
 
 Procesrequirements (ook wel user requirements, gebruiks- of gebruikerseisen genoemd) zijn de activiteiten of processen
 die de gebruikers met het ICT-systeem gaan uitvoeren. Hiervoor wordt nogal eens de techniek van use cases (onderdeel van
@@ -28,12 +28,12 @@ N.B. Onder categorieën in de requirements wordt gedacht aan spel categorieën, 
 | Req_01         | Prio_03           | Als gebruiker wil ik een uitleg gepresenteerd krijgen zodat ik kan leren hoe het spel werkt.                                        |
 | Req_02         | Prio_02           | Als gebruiker wil ik met andere spelers kunnen spelen.                                                                              |
 | Req_03         | Prio_02           | Als gebruiker wil ik een nickname invoeren, zodat anderen weten wie ik ben.                                                         |
-| Req_04         | Prio_03           | Als gebruiker wil ik een optionele profanity filter, zodat de madlibs schoon blijven.                                               |
+| Req_04         | Prio_03           | Als gebruiker wil ik een optionele profanity filter, zodat de mad libs schoon blijven.                                              |
 | Req_05         | Prio_01           | Als gebruiker wil ik een keuzemenu hebben met opties voor woorden passend bij categorieën.                                          |
 | Req_06         | Prio_03           | Als gebruiker wil ik een tijdslimiet instellen zodat een ronde niet oneindig duurt.                                                 |
 | Req_07         | Prio_02           | Als gebruiker wil ik een optionele vrije invoermogelijkheid hebben, zodat ik creatief kan zijn.                                     |
 | Req_08         | Prio_02           | Als gebruiker wil ik een woord kunnen rapporteren als deze aanstootgevend is, zodat deze niet meer terug komt in de sessie.         |
-| Req_09         | Prio_01, Prio_02* | Als gebruiker wil ik mijn gekozen woorden ingevuld zien in een madlibs zin en vergelijken met die van andere spelers in de sessie.  |
+| Req_09         | Prio_01, Prio_02* | Als gebruiker wil ik mijn gekozen woorden ingevuld zien in een mad libs zin en vergelijken met die van andere spelers in de sessie. |
 | Req_10         | Prio_03           | Als gebruiker wil ik een puntensysteem zodat ik kan tracken wie de meeste punten heeft.                                             |
 | Req_11         | Prio_03           | Als gebruiker wil ik kunnen kiezen welk antwoord ik het grappigst vindt, zodat een andere speler een punt kan verdienen.            |
 | Req_12         | Prio_01           | Als gebruiker wil ik geen persoonlijke informatie invoeren, zodat het volledig anoniem blijft.                                      |

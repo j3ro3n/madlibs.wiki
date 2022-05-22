@@ -1,6 +1,6 @@
-# Usecase Scenarios
-Voor de MadLibs applicatie zijn een aantal use-case scenarios uitgewerkt.  
-De onderstaande use-cases.....  
+# Usecase Scenarios MadderLibs applicatie
+Voor de MadderLibs applicatie zijn een aantal use-case scenarios uitgewerkt.  
+De onderstaande use-cases zijn aan de hand van het use-case diagram uitgewerkt.  
 
 ## Usecase: Tijdslimiet instellen
 
