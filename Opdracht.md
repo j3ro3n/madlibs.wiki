@@ -8,8 +8,8 @@ Verzamel de volgende artefacten in je portfolio voor het assessment ten behoeve 
 > * ~~Een uitleg over de doelstelling van de applicatie~~ [[Productomschrijving]]
 > * ~~Analyseer de functionaliteit, prioriteer en leg vast in een lijst met user stories/functionele eisen~~ [[RequirementsTraceability]]
 > * ~~Maak een UseCase diagram en werk de belangrijkste usecases uit tot UC beschrijvingen~~ [[Usecasediagram]] [[UsecaseScenarios]]
-> * Leg de acceptatiecriteria vast
-> * Maak van die Usecases testcases die passen bij de acceptatiecriteria en leg de teststrategie vast
+> * ~~Leg de acceptatiecriteria vast~~ [[AcceptatieCriteria]]
+> * ~~Maak van die Usecases testcases die passen bij de acceptatiecriteria en leg de teststrategie vast~~ [[AcceptatieCriteria]]
 
 # Design Patterns 2
 Verzamel de volgende artefacten in je portfolio voor het assessment ten behoeve van de beoordeling van de leeruitkomsten:
@@ -18,7 +18,7 @@ Verzamel de volgende artefacten in je portfolio voor het assessment ten behoeve 
 > * Een class diagram
 > * Een Package Diagram met daarin de architectuur van de Full Stack oplossing
 > * Belangrijkste Sequentiedragrammen
-> * Wireframes en verantwoording hoe deze getest worden.
+> * ~~Wireframes~~ en verantwoording hoe deze getest worden.
 > * Een deployment diagram.
 > * Geef apart aan welke design patterns er gehanteerd worden en verantwoord de keuzes.
 

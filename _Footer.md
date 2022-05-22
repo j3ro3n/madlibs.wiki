@@ -1,4 +1,4 @@
-# J3P4-MadLibs!
+# J3P4-MadderLibs!
 > In opdracht van Avans Hogeschool te Breda.
 >
 > Informatica Bachelor leerjaar 3 ELU-3.4
