@@ -1,4 +1,5 @@
 ## Definition of Done  
+Work in progress... (Moet dit?)
 
 | Definition of done                                               | Acceptatie criteria |
 |------------------------------------------------------------------|---------------------|
