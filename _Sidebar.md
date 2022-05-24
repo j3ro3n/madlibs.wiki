@@ -18,4 +18,5 @@
     * [[ERD-Diagram]]
     * [[Classdiagram]]
     * [[Packagesdiagram]]
+- [[Interne Communicatie]]
 - [[Versiecontrole]]
