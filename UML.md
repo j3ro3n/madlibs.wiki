@@ -5,6 +5,7 @@
 - [[Usecasescenarios]]
 - [[Wireframes]]
 - [[Activiteitendiagram]]
+- [[Deploymentdiagram ]]
 - [[Sequencediagram]]
 - [[ERDdiagram]]
 - [[Classdiagram]]
