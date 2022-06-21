@@ -18,7 +18,7 @@ Verzamel de volgende artefacten in je portfolio voor het assessment ten behoeve 
 > * Een class diagram -> Bryan
 > * Een Package Diagram met daarin de architectuur van de Full Stack oplossing -> Bryan & Rob/Jeroen
 > * Belangrijkste Sequentiedragrammen -> Bryan
-> * ~~Wireframes~~ en verantwoording hoe deze getest worden.
+> * ~~Wireframes en verantwoording hoe deze getest worden.~~
 > * ~~Een deployment diagram.~~ [[Deploymentdiagram]]
 > * Geef apart aan welke design patterns er gehanteerd worden en verantwoord de keuzes. -> Rob/Bryan
 
