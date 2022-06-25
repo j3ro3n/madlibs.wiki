@@ -7,6 +7,7 @@
 - [[UserStories]]
 - [[RequirementsTraceability]]
 - [[AcceptatieCriteria]]
+- [[SecurityPrivacy]]
 - [[DefinitionOfDone]]
 - [[Infrastructuur]]
 - [[UML]]
