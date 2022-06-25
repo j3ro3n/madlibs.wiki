@@ -27,7 +27,7 @@ Verzamel de volgende artefacten in je portfolio voor het assessment ten behoeve 
 
 > * ~~Werk de API voor de eigen applicatie uit.~~
 > * Pas ontwerpen eventueel aan op basis van nieuwe inzichten voor de RESTFull API -> Jeroen
-> * Beschrijf in een PDF document met de naam Security en Privacy uit hoe aspecten van security en privacy uitwerken voor de applicatie. Neem deze en eerdere cursussen als leidraad -> Sven
+> * ~~Beschrijf in een PDF document met de naam Security en Privacy uit hoe aspecten van security en privacy uitwerken voor de applicatie. Neem deze en eerdere cursussen als leidraad~~ [[SecurityPrivacy]]
 
 # Design Patterns 4
 Verzamel de volgende artefacten in je portfolio voor het assessment ten behoeve van de beoordeling van de leeruitkomsten:
