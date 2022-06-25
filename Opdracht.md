@@ -35,6 +35,6 @@ Verzamel de volgende artefacten in je portfolio voor het assessment ten behoeve 
 > * ~~Laat in een video met de naam Testing & Quality zien hoe er getest is op basis van de eerder uitgeschreven testcases~~ [[TestingVideo]]
 > * ~~Deploy in een omgeving naar keuze en laat dit zien in een video met de naam Deployment~~ [[DeploymentVideo]]
 > * Verzamel alle code in een bestand code.zip
-> * Lever alle artefacten (PDF, video, zip etc)  los in, dus niet gezipt! 
+> * Lever alle artefacten (PDF, video, zip etc)  los in, dus niet gezipt! UI Test Code in: [[TestingCode]] 
 > * Lever het in via de juiste inleverlink 
 
