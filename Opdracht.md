@@ -32,7 +32,7 @@ Verzamel de volgende artefacten in je portfolio voor het assessment ten behoeve 
 # Design Patterns 4
 Verzamel de volgende artefacten in je portfolio voor het assessment ten behoeve van de beoordeling van de leeruitkomsten:
 
-> * Laat in een video met de naam Testing & Quality zien hoe er getest is op basis van de eerder uitgeschreven testcases [[TestingVideo]]
+> * ~~Laat in een video met de naam Testing & Quality zien hoe er getest is op basis van de eerder uitgeschreven testcases~~ [[TestingVideo]]
 > * ~~Deploy in een omgeving naar keuze en laat dit zien in een video met de naam Deployment~~ [[DeploymentVideo]]
 > * Verzamel alle code in een bestand code.zip
 > * Lever alle artefacten (PDF, video, zip etc)  los in, dus niet gezipt! 
